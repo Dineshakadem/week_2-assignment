@@ -1,0 +1,60 @@
+# =========================
+# Python / VS Code project
+# LoanLogic - Credit Approval Project
+# =========================
+
+# --- Virtual environment ---
+.venv/
+env/
+venv/
+ENV/
+*.env
+
+# --- Python cache / build ---
+__pycache__/
+*.py[cod]
+*$py.class
+build/
+dist/
+*.egg-info/
+.eggs/
+*.manifest
+*.spec
+
+# --- VS Code / IDE configs ---
+.vscode/
+.idea/
+*.code-workspace
+
+# --- Logs and temp files ---
+*.log
+*.tmp
+*.bak
+*.swp
+*.DS_Store
+
+# --- Data and models ---
+# Keep small clean_dataset.csv, ignore large raw or temporary data
+data/raw_*.csv
+data/*.xlsx
+data/*.xls
+data/*.zip
+models/
+figures/
+notebooks/
+
+# --- Output artifacts ---
+*.joblib
+*.pkl
+*.h5
+*.sav
+*.npy
+*.npz
+
+# --- OS-specific files ---
+Thumbs.db
+.DS_Store
+
+# --- GitHub Copilot / editor metadata ---
+*.history/
+.history/
